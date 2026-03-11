@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Winstone Prime - Professional Trading Platform | Forex, Crypto & More</title>
+    <meta name="description"
+        content="Trade forex, commodities, cryptocurrencies, and indices with Winstone Prime. Professional trading platform with MT5, competitive spreads, and advanced tools.">
+    <meta name="keywords"
+        content="forex trading, cryptocurrency trading, commodities trading, MetaTrader 5, FIX API, trading platform, CFDs">
+    <meta name="author" content="Winstone Prime Markets Limited">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Winstone Prime - Professional Trading Platform">
+    <meta property="og:description"
+        content="Trade forex, commodities, cryptocurrencies, and indices with advanced tools and competitive spreads.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://winstoneprime.com">
+    <meta property="og:image"
+        content="https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=1200">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Winstone Prime - Professional Trading Platform">
+    <meta name="twitter:description"
+        content="Trade forex, commodities, cryptocurrencies, and indices with advanced tools.">
+    <meta name="twitter:image"
+        content="https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=1200">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://winstoneprime.com">
+
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700;800;900&display=swap"
+        as="style">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FinancialService",
+        "name": "Winstone Prime",
+        "description": "Professional trading platform for forex, commodities, cryptocurrencies, and indices",
+        "url": "https://winstoneprime.com",
+        "logo": "https://winstoneprime.com/logo.png",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+447723557667",
+            "contactType": "customer service",
+            "email": "support@winstoneprime.com"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Suite 305, Griffith Corporate Centre",
+            "addressLocality": "Kingstown",
+            "postalCode": "P.O. Box 1510",
+            "addressCountry": "VC"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#hero" title="Winstone Prime Trading Platform">
+                <div class="brand-logo">
+                    <div class="logo-icon">
+                        <img src="winstone logo.png" alt="Logo" style="width: 40px; height: auto;">
+                    </div>
+
+                    <span class="brand-text">Winstone Prime</span>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#markets">Markets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#platforms">Platforms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#accounts">Accounts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#promotions">Promotions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#partners">Partner</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <button class="btn btn-outline-primary me-3" onclick="openDemo()" aria-label="Try Demo Account">
+                        <i class="fas fa-play"></i>
+                        Try Demo
+                    </button>
+                    <button class="btn btn-primary" onclick="openAccount()" aria-label="Start Trading">
+                        <i class="fas fa-rocket"></i>
+                        Start Trading
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-animation">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+        </div>
+
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="hero-content">
+                        <div class="hero-badge animated-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Built for Traders</span>
+                            <div class="badge-glow"></div>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Welcome to Your <span class="text-primary animated-gradient">Trading Edge</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Winstone Prime is more than a platform—it's your launchpad. Whether you're trading forex,
+                            commodities, cryptocurrencies, or indices, Winstone brings the tools, markets, and insights
+                            you need to trade smart.
+                        </p>
+
+                        <div class="hero-actions">
+                            <button class="btn btn-primary btn-lg pulse-animation" onclick="openAccount()"
+                                aria-label="Start Trading Now">
+                                <i class="fas fa-rocket"></i>
+                                Start Trading Now
+                            </button>
+                            <button class="btn btn-outline-primary btn-lg" onclick="openDemo()"
+                                aria-label="Try Demo Account">
+                                <i class="fas fa-play"></i>
+                                Try Demo Account
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="hero-platform">
+                        <div class="platform-mockup">
+                            <div class="platform-header">
+                                <div class="platform-controls">
+                                    <span class="control red"></span>
+                                    <span class="control yellow"></span>
+                                    <span class="control green"></span>
+                                </div>
+                                <div class="platform-title">Winstone Prime Terminal</div>
+                                <div class="platform-status">
+                                    <span class="status-dot"></span>
+                                    Live Markets
+                                </div>
+                            </div>
+                            <div class="platform-body">
+                                <div class="trading-chart">
+                                    <canvas id="tradingChart" width="400" height="200"></canvas>
+                                    <div class="chart-info">
+                                        <div class="price-display">
+                                            <span class="current-price">1.0847</span>
+                                            <span class="price-change positive">+0.21%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Markets Section -->
+    <section class="section bg-light" id="markets">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-aos="fade-up">Markets We Cover</h2>
+                <p data-aos="fade-up" data-aos-delay="100">Trade a diverse range of instruments: forex, commodities,
+                    stocks, bonds, indices, cryptos. Whatever your strategy, you'll find a market that fits.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="market-card">
+                        <div class="market-icon">
+                            <i class="fas fa-euro-sign"></i>
+                        </div>
+                        <h3>CFD</h3>
+                        <p>Major, minor, and exotic currency pairs with competitive spreads and flexible leverage.</p>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span class="stat-label">Pairs Available:</span>
+                                <span class="stat-value">50+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="market-card">
+                        <div class="market-icon">
+                            <i class="fab fa-bitcoin"></i>
+                        </div>
+                        <h3>Cryptocurrencies</h3>
+                        <p>Trade Bitcoin, Ethereum, and other major digital assets with 24/7 market access.</p>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span class="stat-label">Crypto Pairs:</span>
+                                <span class="stat-value">30+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="market-card">
+                        <div class="market-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3>Commodities</h3>
+                        <p>Gold, silver, oil, and agricultural products with competitive pricing and deep liquidity.</p>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span class="stat-label">Assets Available:</span>
+                                <span class="stat-value">25+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="market-card">
+                        <div class="market-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Indices & Stocks</h3>
+                        <p>Global stock indices and individual stocks from major exchanges worldwide.</p>
+                        <div class="market-stats">
+                            <div class="stat">
+                                <span class="stat-label">Markets:</span>
+                                <span class="stat-value">15+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trading Platforms Section -->
+    <section class="section" id="platforms">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-aos="fade-up">Trading Platforms</h2>
+                <p data-aos="fade-up" data-aos-delay="100">We support MetaTrader 5 and FIX API—powerful, reliable, and
+                    fast.</p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="platform-info">
+                        <div class="platform-item">
+                            <div class="platform-item-icon">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <div class="platform-item-content">
+                                <h3>MetaTrader 5</h3>
+                                <p>MT5 gives you charting, one‑click trades, multi‑timeframe analysis, and
+                                    professional-grade tools for serious trading.</p>
+                                <ul>
+                                    <li>Advanced charting capabilities</li>
+                                    <li>One-click trading execution</li>
+                                    <li>Multi-timeframe analysis</li>
+                                    <li>Automated trading support</li>
+                                    <li>Built-in technical indicators</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="platform-item">
+                            <div class="platform-item-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="platform-item-content">
+                                <h3>FIX API</h3>
+                                <p>FIX API offers a seamless connection for advanced traders seeking direct market
+                                    access and institutional-grade connectivity.</p>
+                                <ul>
+                                    <li>Ultra-low latency execution</li>
+                                    <li>Direct market access</li>
+                                    <li>Custom integrations</li>
+                                    <li>Institutional-grade security</li>
+                                    <li>High-frequency trading support</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="platform-showcase">
+                        <div class="platform-app-preview">
+                            <img src="winstone trading app.png" alt="MetaTrader 5 Trading Platform Interface"
+                                class="img-fluid rounded platform-image" loading="lazy">
+                        </div>
+
+                        <div class="app-info">
+                            <div style="
+        position: absolute;
+        top: 0;
+        right: 0;
+        background: linear-gradient(90deg, #001f91, #0033cc);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 700;
+        padding: 4px 12px;
+        border-bottom-left-radius: 12px;
+        letter-spacing: 0.5px;
+    ">
+                                COMING SOON
+                            </div>
+
+                            <div class="app-header">
+                                <div class="app-logo">
+                                    <span class="logo-w">W</span>
+                                </div>
+
+                                <div class="app-details">
+                                    <h4>Winstone Prime Trading Platform</h4>
+                                    <p>
+                                        Experience professional trading on the go with our advanced mobile platform.
+                                        Access global markets, execute trades, and manage your portfolio from anywhere.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                        <div class="app-features">
+                            <div class="feature-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Mobile Trading</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Real-time Charts</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-bell"></i>
+                                <span>Price Alerts</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Secure Trading</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Account Types Section (Preview) -->
+    <section class="section bg-light" id="accounts">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-aos="fade-up">Account Types to Match Your Strategy</h2>
+                <p data-aos="fade-up" data-aos-delay="100">Choose from our three professional account tiers designed
+                    for different trading styles and experience levels</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="account-card-preview">
+                        <div class="account-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Standard</h3>
+                        <div class="account-price">From $200</div>
+                        <p>Perfect for beginners with low entry requirements and flexible leverage options</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 1 pip spreads</li>
+                            <li><i class="fas fa-check"></i> 1:500 leverage</li>
+                            <li><i class="fas fa-check"></i> Market execution</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="account-card-preview featured">
+                        <div class="featured-badge">Popular</div>
+                        <div class="account-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Pro</h3>
+                        <div class="account-price">From $200</div>
+                        <p>Zero spreads with commission-based pricing for experienced traders</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 0 pip spreads</li>
+                            <li><i class="fas fa-check"></i> $8 commission/lot</li>
+                            <li><i class="fas fa-check"></i> 1:500 leverage</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="account-card-preview">
+                        <div class="account-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>Premium</h3>
+                        <div class="account-price">From $5,000</div>
+                        <p>Premium features with institutional access and dedicated support</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 0 pip spreads</li>
+                            <li><i class="fas fa-check"></i> $6 commission/lot</li>
+                            <li><i class="fas fa-check"></i> 1:400 leverage</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="400">
+                <a href="accounttype.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-table"></i>
+                    View Detailed Account Comparison
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section class="section" id="promotions">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-aos="fade-up">Promotions That Work for You</h2>
+                <p data-aos="fade-up" data-aos-delay="100">Kickstart your journey with real value</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="promotion-card">
+                        <div class="promotion-ribbon">Free</div>
+                        <div class="promotion-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>Free Bonus Offers</h3>
+                        <p>Get trading with no initial investment. Start your trading journey with our generous bonus
+                            offers.</p>
+                        <div class="promotion-value">No Deposit Required</div>
+                        <button class="btn btn-primary" onclick="claimBonus()" aria-label="Claim Free Bonus">Claim
+                            Bonus</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="promotion-card">
+                        <div class="promotion-ribbon">Protected</div>
+                        <div class="promotion-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Insurance Program</h3>
+                        <p>Shield up to 100% of your deposit with our comprehensive insurance protection program.</p>
+                        <div class="promotion-value">100% Coverage</div>
+                        <button class="btn btn-primary" onclick="learnInsurance()"
+                            aria-label="Learn About Insurance">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="promotion-card">
+                        <div class="promotion-ribbon">Rewards</div>
+                        <div class="promotion-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Contest & Rewards</h3>
+                        <p>Demo contests, birthday bonuses, cash‑back rewards—designed to keep you in the game.</p>
+                        <div class="promotion-value">Multiple Rewards</div>
+                        <button class="btn btn-primary" onclick="joinRewards()" aria-label="Join Rewards Program">Join
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section
+    <section class="section safety-disclosure bg-light" id="safety">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-aos="fade-up">Your Safety Means Everything—Here's the Full Story</h2>
+                <p data-aos="fade-up" data-aos-delay="100">Here's what you need to know, straight up</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="safety-info">
+                        <div class="safety-item warning">
+                            <div class="safety-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="safety-content">
+                                <h4>Regulatory Status</h4>
+                                <p>Winstone Prime operates under Saint Vincent and the Grenadines—but isn't regulated by
+                                    major bodies like the FCA or ASIC. That means fewer safeguards for your funds.</p>
+                            </div>
+                        </div>
+
+                        <div class="safety-item warning">
+                            <div class="safety-icon">
+                                <i class="fas fa-eye-slash"></i>
+                            </div>
+                            <div class="safety-content">
+                                <h4>Transparency Limitations</h4>
+                                <p>You'll find the company name (Winstone Prime Markets Limited) and basic contact info,
+                                    but not much else about ownership or operations.</p>
+                            </div>
+                        </div>
+
+                        <div class="safety-item warning">
+                            <div class="safety-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="safety-content">
+                                <h4>Pricing Details</h4>
+                                <p>Spreads, fees, commissions—details are vague. That can lead to surprises when you
+                                    trade.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="safety-summary">
+                        <div class="safety-card">
+                            <div class="card-header">
+                                <h3>Customer Experience</h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="risk-warning">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <p><strong>Customer feedback is mixed.</strong> A fair share of users mention
+                                        withdrawal delays and slow support response times.</p>
+                                </div>
+
+                                <div class="disclaimer-section">
+                                    <h5>Bottom Line:</h5>
+                                    <p>Winstone Prime delivers powerful tools and markets. But make sure you're
+                                        comfortable with the risk profile—especially around regulation and transparency.
+                                    </p>
+                                </div>
+
+                                <div class="disclaimer-section">
+                                    <h5>Risk Considerations:</h5>
+                                    <ul>
+                                        <li>Limited regulatory oversight</li>
+                                        <li>Potential withdrawal delays</li>
+                                        <li>Variable customer support quality</li>
+                                        <li>Pricing transparency concerns</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+ <section class="partners-section" id="partners">
+  <div class="partners-container">
+
+    <!-- CPA Affiliate -->
+    <div class="partner-card">
+      <h2 class="partner-title">CPA Affiliate Program</h2>
+      <p class="partner-desc">
+        Earn competitive CPA commissions for every qualified client you refer to us.
+        Perfect for digital marketers and online promoters.
+      </p>
+
+      <h4 class="partner-subtitle">Strong Online Presence</h4>
+      <ul class="partner-list">
+        <li>Website owners</li>
+        <li>Social media influencers</li>
+        <li>Content creators & bloggers</li>
+        <li>Performance marketers</li>
+      </ul>
+
+      <a href="#" class="partner-btn outline">Become an Affiliate</a>
+    </div>
+
+    <!-- IB Program -->
+    <div class="partner-card ib-card">
+      <h2 class="partner-title light">Introducing Broker (IB) Program</h2>
+      <p class="partner-desc light">
+        Earn ongoing volume-based rebates for every client you introduce who trades on our platform.
+      </p>
+
+      <h4 class="partner-subtitle light">Strong Trader Network</h4>
+      <ul class="partner-list light">
+        <li>Fund managers</li>
+        <li>Signal providers</li>
+        <li>Trading educators</li>
+        <li>Community leaders</li>
+      </ul>
+
+      <a href="#" class="partner-btn solid">Become an IB Partner</a>
+    </div>
+
+  </div>
+</section>
+<!-- Crypto Payment Section 
+<section class="crypto-payment-section" id="crypto-payment">
+  <div class="crypto-content">
+    <h2>Instant Account Opening & Funding</h2>
+    <p>Trade within minutes. We accept <strong>Crypto Payments (USDT)</strong>.</p>
+
+    <div class="crypto-buttons">
+      <a href="#" class="btn-primary">Get Started</a>
+      <a href="#" class="btn-outline">Try a Free Demo</a>
+    </div>
+  </div>
+</section> -->
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg-animation">
+            <div class="cta-shape cta-shape-1"></div>
+            <div class="cta-shape cta-shape-2"></div>
+            <div class="cta-shape cta-shape-3"></div>
+        </div>
+
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <h2>Instant Account Opening & Funding</h2>
+                    <p>Trade within minutes. We accept <strong>Crypto Payments (USDT)</strong>.</p>
+
+                    <div class="cta-actions">
+                        <button class="btn btn-primary btn-lg cta-btn-primary" onclick="openAccount()"
+                            aria-label="Open Live Account">
+                            <i class="fas fa-rocket"></i>
+                            Open Live Account
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg cta-btn-demo" onclick="openDemo()"
+                            aria-label="Try Demo Account">
+                            <i class="fas fa-play"></i>
+                            Try Demo Account
+                        </button>
+                    </div>
+
+                    <div class="cta-features">
+                        <div class="cta-feature">
+                            <i class="fas fa-check"></i>
+                            <span>No hidden fees</span>
+                        </div>
+                        <div class="cta-feature">
+                            <i class="fas fa-check"></i>
+                            <span>24/7 support</span>
+                        </div>
+                        <div class="cta-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Advanced platforms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section bg-light" id="contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-aos="fade-up">Contact Us</h2>
+                <p data-aos="fade-up" data-aos-delay="100">Get in touch with our team</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Support</h3>
+                        <p>Get help with your account, trading questions, or technical issues.</p>
+                        <div class="contact-info">
+                            <strong>Email:</strong> support@winstoneprime.com
+                        </div>
+                        <a href="mailto:support@winstoneprime.com" class="btn btn-outline-primary"
+                            aria-label="Send Email">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Email
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone Support</h3>
+                        <p>Speak directly with our experienced support team.</p>
+                        <div class="contact-info">
+                            <strong>Phone:</strong> +1 (917) 695-8960
+                        </div>
+                        <a href="tel:+447723557667" class="btn btn-outline-primary" aria-label="Call Now">
+                            <i class="fas fa-phone"></i>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-12" data-aos="fade-up" data-aos-delay="300">
+                    <div class="office-info text-center">
+                        <h3>Our Office</h3>
+                        <div class="office-details">
+                            <div class="office-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Winstone Prime Markets Limited</strong><br>
+                                   Address: N 1 , Ilia and Nino Nakashidze Street<br>
+                                    (Avlevi), Tbilisi. Georgia.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="footer-brand">
+                            <div class="brand-logo mb-3">
+                                <div class="logo-icon">
+                                    <img src="winstone logo.png" alt="Logo" style="width: 40px; height: auto;">
+                                </div>
+
+                                <span>Winstone Prime</span>
+                            </div>
+                            <p>Professional trading platform designed for traders who demand excellence. Access global
+                                markets with competitive terms and advanced technology.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="footer-section">
+                            <h4>Trading</h4>
+                            <ul>
+                                <li><a href="#markets">Forex Trading</a></li>
+                                <li><a href="#markets">Cryptocurrency</a></li>
+                                <li><a href="#markets">Commodities</a></li>
+                                <li><a href="#markets">Indices</a></li>
+                                <li><a href="#markets">Stocks</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="footer-section">
+                            <h4>Platforms</h4>
+                            <ul>
+                                <li><a href="#platforms">MetaTrader 5</a></li>
+                                <li><a href="#platforms">FIX API</a></li>
+                                <li><a href="#" onclick="downloadPlatforms()">Downloads</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="footer-section">
+                            <h4>Accounts</h4>
+                            <ul>
+                                <li><a href="accounttype.html">Standard Account</a></li>
+                                <li><a href="accounttype.html">Pro Account</a></li>
+                                <li><a href="accounttype.html">Premium Account</a></li>
+                                <li><a href="#" onclick="openDemo()">Demo Account</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-3 col-6">
+                        <div class="footer-section">
+                            <h4>Support</h4>
+                            <ul>
+                                <li><a href="#contact">Contact Us</a></li>
+                                <li><a href="#safety">Risk Warning</a></li>
+                                <li><a href="#" onclick="showTerms()">Terms of Service</a></li>
+                                <li><a href="#" onclick="showPrivacy()">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-12 text-center">
+                        <p class="footer-copyright">
+                            &copy; 2025 Winstone Prime Markets Limited. All rights reserved.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row mt-3">
+                    <div class="col-12">
+    <div class="col-12">
+  <div class="legal-notice">
+  <small>
+
+    <strong>Legal:</strong>
+    Winstone Prime Markets Limited is incorporated in Saint Vincent and the Grenadines as an International Business
+    Company. The company conducts its business activities in accordance with applicable International Business
+    Companies regulations and applicable laws of Saint Vincent and the Grenadines.
+    <br><br>
+
+    <strong>Risk Warning:</strong>
+    Trading leveraged products such as Forex and CFDs may not be suitable for all investors as they carry a high
+    degree of risk to your capital. Please ensure that you fully understand the risks involved, taking into account
+    your investment objectives and level of experience, before trading, and if necessary seek independent advice.
+    Please read the full Risk Disclosure.
+    <br><br>
+
+    <strong>Regional Restrictions:</strong>
+    Winstone Prime Markets Limited does not provide services to residents of the United States of America (USA),
+    <strong> Arab Emirates (UAE)</strong>, <strong>India</strong>, Canada, United Kingdom, European Union countries, Australia, Japan,
+    Iran, Syria, North Korea, or any country where such distribution or use would be contrary to local laws or
+    regulations.
+
+  </small>
+</div>
+</div>
+</div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <div class="fab-main" onclick="toggleFabMenu()" aria-label="Open quick actions menu">
+            <i class="fas fa-plus"></i>
+        </div>
+        <div class="fab-menu">
+            <button class="fab-item" onclick="openDemo()" title="Demo Account" aria-label="Demo Account">
+                <i class="fas fa-play"></i>
+            </button>
+            <button class="fab-item" onclick="location.href='accounttype.html'" title="Account Types"
+                aria-label="Account Types">
+                <i class="fas fa-table"></i>
+            </button>
+            <button class="fab-item" onclick="openAccount()" title="Open Account" aria-label="Open Account">
+                <i class="fas fa-user-plus"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" onclick="scrollToTop()" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
